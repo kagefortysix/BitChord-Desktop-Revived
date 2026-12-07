@@ -25,6 +25,11 @@
 
 </div>
 
+> [!NOTE]
+> **Merged Upstream ✅ — Likely No Further Updates:** This fork by [@kagefortysix](https://github.com/kagefortysix) added **BitChord LAN Connect** ([PR #220](https://github.com/Bntagaaa/BitChord-Desktop-Revived/pull/220)), which has now been **merged and released officially** in [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+` / `v1.10.3`). Because LAN Connect is now included in the main upstream repository, **this fork will likely not receive further updates** — please download future releases directly from [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest).
+>
+> - **Companion Android APK (required for LAN Connect):** [**kagefortysix/BitChord-Android Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) (upstream PR: [kushagrasinghx/BitChord#2003](https://github.com/kushagrasinghx/BitChord/pull/2003))
+
 > [!IMPORTANT]
 > BitChord Desktop Revived is an unofficial fork of the original BitChord desktop app. I maintain and release Revived independently. I don’t collaborate with the teams behind other BitChord forks and am not affiliated with them. The credits in this README acknowledge specific code or ideas used in Revived. You can find builds I publish for Revived on the GitHub Releases page.
 
