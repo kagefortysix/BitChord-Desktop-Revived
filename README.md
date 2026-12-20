@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1920" height="1080" alt="Dekstop(1)" src="https://github.com/user-attachments/assets/e70aae3c-8388-4957-bf9f-e4eac9a78dac" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4f23bb5f-a0a8-4b06-b32b-c89d820595fe" />
 
 
 <br>
@@ -12,23 +12,23 @@
      src="https://github.com/user-attachments/assets/dc498e1b-f9c7-4d0d-a173-a4669c193e9c" /></h1>
 
 
-**A desktop music experience, refined.**
+**A desktop Youtube Music Client, with aesthetics inspired by Apple Music.**
 
 **BitChord Desktop Revived** is a community-maintained BitChord PC and YouTube Music desktop app, continuing development of the original BitChord desktop experience. It brings together a polished interface, immersive playback, and desktop-first controls for Windows and Linux.
 
 
-![Status](https://img.shields.io/badge/status-revival%20in%20progress-DAA520?style=flat-square)
-![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux-6677AA?style=flat-square)
-[![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-555555?style=flat-square)](LICENSE)
+<br/>
+
+[![Latest release](https://img.shields.io/github/v/release/Bntagaaa/BitChord-Desktop-Revived?style=for-the-badge&labelColor=0d1117)](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases)
+[![License](https://img.shields.io/github/license/Bntagaaa/BitChord-Desktop-Revived?style=for-the-badge&labelColor=0d1117)](LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/Bntagaaa/BitChord-Desktop-Revived/total?style=for-the-badge&labelColor=0d1117)](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases)
+[![Join Our Discord Server](https://img.shields.io/badge/JOIN%20OUR-DISCORD%20SERVER-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YqCYWg4aMx)
+[![Saweria](https://img.shields.io/badge/SAWERIA-SUPPORT_BNTAGAAA-FFDD00?style=for-the-badge&labelColor=555555)](https://saweria.co/bntagaaa)
+
 
 [**Downloads**](#downloads) · [**Features**](#features) · [**Build**](#building-from-source) · [**Credits**](#credits--upstream)
 
 </div>
-
-> [!NOTE]
-> **Merged Upstream ✅ — Likely No Further Updates:** This fork by [@kagefortysix](https://github.com/kagefortysix) added **BitChord LAN Connect** ([PR #220](https://github.com/Bntagaaa/BitChord-Desktop-Revived/pull/220)), which has now been **merged and released officially** in [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+` / `v1.10.3`). Because LAN Connect is now included in the main upstream repository, **this fork will likely not receive further updates** — please download future releases directly from [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest).
->
-> - **Companion Android APK (required for LAN Connect):** [**kagefortysix/BitChord-Android Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) (upstream PR: [kushagrasinghx/BitChord#2003](https://github.com/kushagrasinghx/BitChord/pull/2003))
 
 > [!IMPORTANT]
 > BitChord Desktop Revived is an unofficial fork of the original BitChord desktop app. I maintain and release Revived independently. I don’t collaborate with the teams behind other BitChord forks and am not affiliated with them. The credits in this README acknowledge specific code or ideas used in Revived. You can find builds I publish for Revived on the GitHub Releases page.
@@ -41,13 +41,64 @@
 <h2 id="features">✨ Highlights</h2>
 
 
-- **Apple Music Experience** - A refined, modern interface featuring elegant frosted surfaces, adaptive blur, a Mica-inspired sidebar, smooth animations, and seamless light/dark themes.
-- **Immersive Music Visuals** - Bring your music to life with Spotify Canvas, Apple Music-inspired animated artist backgrounds, dynamic artwork colors, and beautifully synchronized lyrics.
-- **A More Personal Player** - Enjoy a fullscreen listening experience, a resizable floating player, intuitive playback controls, and seamless queue management.
-- **All Your Music, One Place** - Explore and stream through YouTube Music, access your Spotify library, discover new releases, and enjoy local music and offline downloads.
-- **Powerful Audio Features** - Fine-tune your listening experience with an equalizer, crossfade, experimental Automix, and advanced playback capabilities.
-- **Connected Listening** - Stay connected with Discord Rich Presence, Last.fm and ListenBrainz scrobbling, and integrated music services.
-- **Made for Desktop** - Designed for Windows and Linux with native media controls, customizable interface options, and keyboard shortcuts like `Ctrl+K` for Quick Search and `Ctrl+/` for the shortcut guide.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+#### 🎵 Playback & Audio
+- **YouTube Music streaming** — search, browse, and play music directly from YouTube Music.
+- **Lossless & Hi-Res audio** — enjoy FLAC and ALAC from supported module sources.
+- **Next-Generation AutoMix** — AI-assisted beat and vocal analysis for intelligent song transitions.
+- **Gapless playback & Crossfade** — seamless transitions between tracks.
+- **Advanced audio controls** — equalizer, playback settings, and customizable audio output.
+- **Music Videos** — switch between audio and music video playback.
+- **Offline downloads** — download individual tracks and entire playlists.
+- **Local music library** — play and organize music stored on your device.
+- **Best Part** — jump directly to the most replayed section of a song.
+
+#### 🔗 Connectivity & Synchronization
+- **Cross Control** — remotely control and transfer playback between desktop and Android using [BitChord Android Connect](https://github.com/Bntagaaa/BitChord-Android-Connect).
+- **Secure device pairing** — encrypted communication, automatic discovery, PIN and QR pairing.
+- **Google Drive Backup & Restore** — synchronize listening history, statistics, and Replay data across desktop and Android clients using BitChord Android Connect.
+- **Local Backup & Restore** — export and import your data through portable JSON files.
+- **Google account integration** — access personalized YouTube Music content.
+- **Spotify integration** — access your Spotify library and import playlists.
+- **Discord Rich Presence** — share your current listening activity.
+- **ListenBrainz scrobbling** — keep track of your listening activity.
+- **Extensible module sources** — customize supported music sources and integrations.
+
+    </td>
+    <td width="50%" valign="top">
+
+#### 🎨 Design & Listening Experience
+- **Apple Music-inspired interface** — a refined desktop experience inspired by Apple Music for macOS.
+- **Immersive Artist Motion** — animated artist backgrounds, adaptive colors, and artist wordmarks.
+- **Animated album artwork & Spotify Canvas** — bring your music to life with motion visuals.
+- **Advanced synchronized lyrics** — animated word-level lyrics, translation, and romanization.
+- **Classic & Centered Player layouts** — customize your fullscreen listening experience.
+- **Dynamic mesh gradients** — immersive backgrounds generated from artwork colors.
+- **Floating Player** — elegant playback controls with integrated lyrics and queue access.
+- **Picture-in-Picture** — enjoy supported music visuals while using other applications.
+- **Appearance customization** — light and dark themes, typography, blur, and visual effects.
+
+#### 💻 Desktop & Library Experience
+- **Designed for Windows & Linux** — desktop-focused layouts and platform integrations.
+- **Native Windows title bar** — integrated window controls and modern desktop styling.
+- **Personalized Radio & Supermix** — discover music through personalized stations and recommendations.
+- **BitChord Replay** — explore listening history, top songs, artists, albums, genres, and statistics.
+- **Organized music library** — dedicated tabs for playlists, albums, artists, and subscriptions.
+- **Quick Search** — instantly find music with `Ctrl+K`.
+- **Keyboard shortcuts** — access playback and navigation controls, with `Ctrl+/` for the shortcut guide.
+- **Native media controls** — control playback through your operating system.
+- **Unified Video Engine** — shared rendering architecture for animated artwork, Canvas, music videos, and Picture-in-Picture.
+- **Smart Memory Management** — adaptive cache management and native resource optimizations.
+- **Free & Open Source** — transparent, community-driven development under GPLv3.
+
+    </td>
+  </tr>
+</table>
+
 </div>
 
 <div align="center">
@@ -64,6 +115,9 @@
 
 </div>
 <div align="center">
+
+<div align="center">
+
 
 <h2 id="building-from-source">⚙️ Build from source</h2>
 
@@ -108,8 +162,12 @@ We would also like to recognize the following projects and their contributors:
 
 We sincerely appreciate the work and dedication of all developers whose contributions continue to make BitChord better.
 
-### License
+<div align="center">
 
+<h2 id="features">Lisence</h2>
+<div align="center">
+
+<div align="left">
 BitChord Desktop — Revived is distributed under the **[GNU General Public License v3.0](https://github.com/Bntagaaa/BitChord-Desktop-Revived/blob/main/LICENSE)**.
 
 This project builds upon GPL-licensed source code from the original BitChord repository and compatible community forks. Original copyright notices and applicable license terms remain in effect.
@@ -118,8 +176,26 @@ You are free to use, study, modify, and redistribute the GPL-covered source code
 
 Third-party libraries, fonts, artwork, and other assets may be subject to their own licenses and usage restrictions.
 
-### Disclaimer
+<div align="left">
 
-BitChord Desktop — Revived is an **unofficial, independent community project**. It is not maintained, sponsored, or endorsed by the original BitChord developers or other referenced community forks.
+<div align="center">
+<h2 id="features">Star History</h2>
 
-This project is not affiliated with or endorsed by **YouTube, Google, Spotify, Apple**, or their respective subsidiaries. All trademarks and service names belong to their respective owners.
+<a href="https://www.star-history.com/?repos=bntagaaa%2Fbitchord-desktop-revived&type=timeline&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=bntagaaa/bitchord-desktop-revived&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=bntagaaa/bitchord-desktop-revived&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=bntagaaa/bitchord-desktop-revived&type=date&legend=top-left" />
+ </picture>
+</a>
+
+<div align="center">
+<h2 id="features">Disclaimer & Legal Notice</h2>
+<div align="left">
+
+BitChord is an independent, community-driven third-party audio player and client. It is **not** associated with Google LLC, YouTube Music, Deezer, Telegram, or any of their parent companies.
+
+* **No Media Hosting:** BitChord does not host, upload, or store copyrighted music files. It operates strictly as an interface to scan local device storage or stream media directly from public, public-facing, or user-authenticated APIs.
+* **Fair Use & API Usage:** This software is created solely for personal research, educational, and fair-use purposes. The user is entirely responsible for ensuring their usage aligns with their local copyright laws and YouTube Terms of Service.
+* **No Ad-Blocking Guarantee:** While BitChord focuses on providing a clean listening environment, it does not guarantee permanent bypasses or modifications to commercial third-party platform conditions.
+* **Copyleft:** BitChord is free software under the GPLv3. The license does not let anyone forbid others from selling or redistributing copies, but any distribution must come with the Corresponding Source under the same license
